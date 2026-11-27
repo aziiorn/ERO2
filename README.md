@@ -6,6 +6,8 @@ Ce projet étudie l’effet de différentes règles de priorité sur les perform
 
 L’étude s’appuie sur des données de temps de traitement, des données récupérées depuis l’intra EPITA et des simulations de plusieurs architectures de files d’attente. Le rapport théorique et l’analyse des scénarios sont disponibles dans [`Rapport.pdf`](Rapport.pdf).
 
+<img width="800px" src="ERO2.gif">
+
 ## Fonctionnalités clés
 
 - Simulation de l’arrivée et du traitement des tags de rendu
@@ -21,7 +23,6 @@ L’étude s’appuie sur des données de temps de traitement, des données réc
 ## Prérequis
 
 - Python 3.11.14
-- `pip`
 
 ## Installation et lancement
 
